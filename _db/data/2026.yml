@@ -3569,10 +3569,10 @@ pictures:
     photographer: 32
   -
     image: 10-az.jpg
-    image_title: "New art by Lucy Instagram @mountfordluc6"
+    image_title: "New art by Lucy Instagram @mountfordlucy"
     caption: "Art In Progress"
     description: "Busy month not least because my very talented partner has two shows she's been creating for - Bucks Art Society and Regents Park Gallery.<br ><br >These are some of the monotypes she's been creating - watercolour on glass sheets then printed onto wetted paper."
-    alt: "New art by Lucy Instagram @mountfordluc6"
+    alt: "New art by Lucy Instagram @mountfordlucy"
     month: october
     photographer: 81
   -
@@ -3952,10 +3952,394 @@ pictures:
     month: october
     photographer: 86
   -
+    image: 11-amy.jpg
+    image_title: "Brighton"
+    caption: "Brighton"
+    description: "We needed a break and so took a wee jaunt to Brighton, which brought much fun and reconnection as it always does."
+    alt: "Graffiti showing a mr man as a skeleton"
+    month: november
+    photographer: 32
+  -
+    image: 11-az.jpg
+    image_title: "Exhibiting at Regents Park Gallery"
+    caption: "Regents Park Gallery"
+    description: "After last month's pic of getting some partner's artwork ready, here's the pictures going up in Regents Park Gallery (a fun way to spend a Friday!). <br ><br >Shameless plug: Instragram <a href=\"https://www.instagram.com/mountfordlucy\">@mountfordlucy</a> / <a href=\"https://www.courtstudios.com/\">www.courtstudios.com</a>"
+    alt: "Picture of my partner's art being hung at Regents Park Gallery"
+    month: november
+    photographer: 81
+  -
+    image: 11-bek.jpg
+    image_title: "The nights are drawing in"
+    caption: "The nights are drawing in"
+    description: "I enjoyed this early evening moon in the sky as I was leaving work one day."
+    alt: "Orange and blue by sky as the sun has just disappeared over the horizon which is a silhouette of black trees shapes. There is a crescent moon between the branches of a tree which are also silhouetted in black near the foreground."
+    month: november
+    photographer: 97
+  -
+    image: 11-bonnie-richard.jpg
+    image_title: "Transformation"
+    caption: "Transformation"
+    description: "A few months ago we posted a photo of the ground floor of our townhouse. This photo is the result of a lot of hard work by our builder and ourselves. It’s beginning to feel like a real home now. Still lots to do.  We are looking forward to working on the outside areas in the spring. We wish you and yours a happy Holiday Season."
+    alt: "Transformation"
+    month: november
+    photographer: 5
+  -
+    image: 11-charlotte.jpg
+    image_title: "The world's tallest digital clock tower"
+    caption: "The world's tallest digital clock"
+    description: "This tower tells the time, down to the second.<br ><br >It took us a couple of nights and several reads of the wiki article before we could understand it!<br ><br >The time in this picture shows 5:56 and 34 seconds."
+    alt: "A tower in the night sky. There is a single vertical row of lights, split into three sections. It does not display actual numbers. It just displays a certain number of lights in each section"
+    month: november
+    photographer: 77
+  -
+    image: 11-chris.jpg
+    image_title: "The Fatberg"
+    caption: "The Fatberg"
+    description: "A small piece of the infamous fatberg (Google it) during the opening week of the new London Museum."
+    alt: "A rock like looking substance actually made from fat and waste in London sewers."
+    month: november
+    photographer: 91
+  -
+    image: 11-clive.jpg
+    image_title: "Early morning patrol"
+    caption: "Early morning patrol"
+    description: "Early morning patrol, Ramsgate."
+    alt: "We see an early morning patrol boat from Ramsgate"
+    month: november
+    photographer: 26
+  -
+    image: 11-dad.jpg
+    image_title: "Sunset over the Common"
+    caption: "Sunset over the Common"
+    description: "Sunset (nearly) over Minchinhampton Common."
+    alt: "Sunset scene"
+    month: november
+    photographer: 22
+  -
+    image: 11-dan.jpg
+    image_title: "Making friends with magpies"
+    caption: "Making friends with magpies"
+    description: "Sat on a bench on Kensington Meadows minding my own business when I met a pair of increasingly bold and friendly magpies."
+    alt: "A black and white bird sat on a short wooden fence."
+    month: november
+    photographer: 6
+  -
+    image: 11-diane.jpg
+    image_title: "Aberglasney Gardens in Nov '26"
+    caption: "Aberglasney Gardens in November '26"
+    description: "Beautiful Autumn colours in Aberglasney this November."
+    alt: "A collage of views in the Welsh countryside, near Cardiff"
+    month: november
+    photographer: 108
+  -
+    image: 11-ed.jpg
+    image_title: "Dog vs Swan"
+    caption: "Dog vs Swan"
+    description: "Puppy vs swan, the first encounter. He loved it, the swan hissed. Standard daily puppy life."
+    alt: "Dog and swan"
+    month: november
+    photographer: 7
+  -
+    image: 11-gareth.jpg
+    image_title: "Adam and Joe"
+    caption: "Adam and Joe"
+    description: "There's a good chance this won't be the only photo of the Adam and Joe reunion on Tom's website this month - and you may well get one taken about a metre to the right. Nevertheless, here's the Royal Albert Hall ahead of the Adam and Joe reunion show which was absolutely fascinating."
+    alt: "The stage of the Royal Albert Hall, viewed from the stalls. The Adam and Joe Show logo is visible. Above it, a screen showing the 1990s Adam and Joe waving at the audience."
+    month: november
+    photographer: 8
+  -
+    image: 11-gill.jpg
+    image_title: "Lakeside view"
+    caption: "Lakeside view"
+    description: "Lakeside view."
+    alt: "Lakeside view"
+    month: november
+    photographer: 9
+  -
+    image: 11-hanna.jpg
+    image_title: "Rainy November"
+    caption: "Rainy November"
+    description: "Is there a better thing to do on a gloomy November afternoon than visit an independent cinema to see You Can See Everything?"
+    alt: "Cinema entrance in and lights reflecting from the wet ground."
+    month: november
+    photographer: 10
+  -
+    image: 11-helen.jpg
+    image_title: "Oxwich Bay"
+    caption: "Oxwich Bay"
+    description: "Morning walk along the beach at Oxwich Bay, Gower."
+    alt: "Photo taken close to the sand on a beach with occasional pebbles, a very shallow incoming tide and cliffs on the other side of the bay in the distance. The sky is mostly clear with some wisps of cloud close to the horizon."
+    month: november
+    photographer: 106
+  -
+    image: 11-himal.jpg
+    image_title: "Shaftesbury Avenue at dusk"
+    caption: "Shaftesbury Avenue at dusk"
+    description: "Shaftesbury Avenue and Charing Cross Road, the heart of London's theatre district, at dusk."
+    alt: "Shaftesbury Avenue and Charing Cross Road at dusk with a red double-decker bus, a car, and a large vertical “PALACE” lit sign on a building."
+    month: november
+    photographer: 82
+  -
+    image: 11-james_bell.jpg
+    image_title: "Night at the museum!"
+    caption: "Night at the museum!"
+    description: "We went to dinosnores - a sleep over at the Natural History Museum. Not sure who was more excited!"
+    alt: "Theo smiles at the camera, kneeling beside his sleeping bag on the tiled floor of the Natural History Museum. A blue whale skeleton hangs overhead, lit in turquoise. Rows of sleeping mats stretch into the distance beneath the stone arches"
+    month: november
+    photographer: 109
+  -
+    image: 11-james_wiggins.jpg
+    image_title: "Dog sitting"
+    caption: "Shall we play a game?"
+    description: "Less sinister than wargames, I dogsat during one of my non-ill days in late November."
+    alt: "A dog, holding a tennis ball, eyes me expectantly"
+    month: november
+    photographer: 29
+  -
+    image: 11-jen.jpg
+    image_title: "Brambly Hedge"
+    caption: "Brambly Hedge"
+    description: "A tough month for family this month as my nan passed away. We finally got together for an autumnal walk around Hidcote to put some smiles back on our faces. The place was full of a little Brambly Hedge trail with miniatures of mice everywhere. The books have become a staple for our oldest kiddo so she loved spotting them, even this one in the cafe window. A lovely day in difficult times."
+    alt: "A sticker on a window depicting a little mouse juggling nuts and berries. A child's finger is pointing at the mouse"
+    month: november
+    photographer: 34
+  -
+    image: 11-jennie.jpg
+    image_title: "Pumpkins at Tyntsfield House"
+    caption: "pumpkins"
+    description: "November started with some beautiful sunny days which showed off the colours of the pumpkins at Tyntsfield house nicely!"
+    alt: "Pumpkins at Tyntsfield House - lots of colours and shapes"
+    month: november
+    photographer: 98
+  -
+    image: 11-jess_newby.jpg
+    image_title: "Birthday flowers"
+    caption: "Birthday  flowers"
+    description: "Flowers and foliage as a treat for my birthday."
+    alt: "A body shaped vase with a selection of foliage, on a wooden surface with red and yellow walls behind, and white stair rods."
+    month: november
+    photographer: 89
+  -
+    image: 11-kat.jpg
+    image_title: "Quiet Sunday morning"
+    caption: "Quiet Sunday morning"
+    description: "I enjoyed sitting in the sun, doing a tapestry of the sun on Sunday morning."
+    alt: "The sun shining onto the kitchen table, illuminating a full cup of coffee and a work-in-progress tapestry depicting the sun."
+    month: november
+    photographer: 13
+  -
+    image: 11-ken.jpg
+    image_title: "London"
+    caption: "London"
+    description: "London at 6am."
+    alt: "London from the window of an aeroplane in the early morning"
+    month: november
+    photographer: 80
+  -
+    image: 11-kirsty.jpg
+    image_title: "Bath"
+    caption: "Fire"
+    description: "It was cold but the fire was very hot and there were marshmallows and giant sparklers."
+    alt: "Fire engulfing a pile of branches, flames dancing upwards towards the night sky in a contorted flickering tongue surrounded by falling, glowing embers"
+    month: november
+    photographer: 14
+  -
+    image: 11-louise.jpg
+    image_title: "Autumn road"
+    caption: "Autumn road"
+    description: "Best time of year along the canal."
+    alt: "A leafy path next to a canal. Trees either side with autumn sun peaking through"
+    month: november
+    photographer: 76
+  -
     image: 11-lyns.jpg
     image_title: "Haunted Fireworks"
     caption: "Haunted Fireworks"
-    description: "Might as well do November while I'm here."
+    description: "Delighted to spot Fanny Button off of Ghosts watching the bonfire parade from an upstairs window."
     alt: "Spooky presence in the window of a pub"
     month: november
     photographer: 15
+  -
+    image: 11-matt_hobbs.jpg
+    image_title: "Little Bonfire!"
+    caption: "Bonfire!"
+    description: "We decided to do something a little different for Bonfire Night this year. We usually head to our local bonfire, but over the past few years it’s become a victim of its own success. What should be a lovely evening out with the family has slowly turned into an enormous queue into a muddy field, followed by standing shoulder to shoulder with a crowd of teenagers, who still seem to think that swearing is the height of sophistication!<br ><br >Instead, we decided to venture a little further afield and support a Bonfire Night in one of the small surrounding villages. And what a lovely evening it turned out to be! A modest bonfire, a lovely little fireworks display, and just enough people to create a proper village atmosphere without feeling overcrowded. Included in the price of each ticket was a bowl of warming soup and some bread.<br ><br >There’s something rather lovely about standing in a field on a crisp November evening, warming yourself by the bonfire, tucking into a bowl of soup, and watching the fireworks light up the night sky. A little village pub is just a stone’s throw away. Nothing particularly extravagant, just a small community coming together and enjoying the evening. A good old-fashioned English Bonfire Night!"
+    alt: "A little bonfire on the hill giving off so much heat!"
+    month: november
+    photographer: 78
+  -
+    image: 11-matt_holyoake.jpg
+    image_title: "It's Chriiiiiiiiiiiiiistmaaaaaaaaaaaaas"
+    caption: "It's Chriiiiiistmaaaaaas"
+    description: "A few decs went up on the last day of November, ready for the festive season."
+    alt: "It's Chriiiiiiiiiiiiiistmaaaaaaaaaaaaas"
+    month: november
+    photographer: 74
+  -
+    image: 11-megan.jpg
+    image_title: "Ludlow Market pictured from the castle"
+    caption: "Ludlow"
+    description: "A view of Ludlow Market on a chilly autumn day - a terrific day trip for us!"
+    alt: "A Tudor market town with older buildings pictured through an archway"
+    month: november
+    photographer: 104
+  -
+    image: 11-mike.jpg
+    image_title: "First Frost"
+    caption: "First Frost"
+    description: "Lovely sunrise on Bathampton meadows with the first frost of the season arriving."
+    alt: "Sun rising behind a hill framed with a beautiful set of tree branches decorated in a white frost"
+    month: november
+    photographer: 103
+  -
+    image: 11-miriam.jpg
+    image_title: "Happy Thanksgiving - have a pecan pie"
+    caption: "Happy Thanksgiving!?"
+    description: "This year was invited to celebrate Thanksgiving with friends. I was tasked with making a pecan pie - a dessert I have always wanted to try. Turns out it’s super easy and fun to make :)"
+    alt: "Central to the photo is a dark brown pie with pecan scattered all over. In the background there is an empty maple syrup bottle, bags of flour and dark brown sugar are cut off at the top."
+    month: november
+    photographer: 107
+  -
+    image: 11-pete_f.jpg
+    image_title: "Stockhill Wood"
+    caption: "Stockhill Wood"
+    description: "Stockhill Wood is a place that feels both ancient and modern at the same time, although I can't find any real information on how old it might actually be. This area of the Mendips was renowned for lead mining for hundreds of years previously, which might explain why the ground swells and drops constantly in odd ways as you explore the forest."
+    alt: "Skeletal trees on the edge of a forest, their burnt ocre leaves carpeting the ground, and every trunk and branch enveloped in a thick coat of bright green lichens and mosses"
+    month: november
+    photographer: 28
+  -
+    image: 11-pete_rogers.jpg
+    image_title: "Herrnhuter Stern"
+    caption: "Herrnhuter Stern"
+    description: "Advent Star. This Herrnhuter Stern is about 1.5m across and now hangs in St Swithins for the Christmas period. It took about 24hrs to make. But worth it."
+    alt: "German style advent star hanging in a church"
+    month: november
+    photographer: 87
+  -
+    image: 11-peter_chamberlin.jpg
+    image_title: "Soy sauce cat"
+    caption: "Soy sauce cat"
+    description: "Apparently you now get cute whimsical charms with Kikkoman soy sauce, and who am I to argue?"
+    alt: "A small ceramic waving cat charm which holds a minuscule model of a soy sauce bottle"
+    month: november
+    photographer: 27
+  -
+    image: 11-rhiannon_lawson.jpg
+    image_title: "Manatee"
+    caption: "Manatee"
+    description: "A trip to the US for Thanksgiving to see the family but THIS was the highlight. This beautiful manatee has a pet rock she carries around. I could watch her for hours."
+    alt: "A manatee in a tank being watched by a small child"
+    month: november
+    photographer: 35
+  -
+    image: 11-richard-monica.jpg
+    image_title: "Winter's Magic"
+    caption: "Winter's magic"
+    description: "Cold winter in the mountains in Romania."
+    alt: "Nature winter cold snow"
+    month: november
+    photographer: 31
+  -
+    image: 11-sarah.jpg
+    image_title: "Merry Christmas from Cheltenham"
+    caption: "Merry. Christmas from Cheltenham"
+    description: "Christmas light show on the council offices in Cheltenham."
+    alt: "Regency building with festive images projected onto facade"
+    month: november
+    photographer: 105
+  -
+    image: 11-sean.jpg
+    image_title: "A church painting sponsored by Haribo"
+    caption: "A church painting sponsored by Haribo"
+    description: "A church painting sponsored by Haribo."
+    alt: "A group of children, bundled up against the cold, occupy the immediate foreground at the bottom of the frame. they are holding brightly colored bags of haribo candy. their parent looks down and smiles at them. they look very thoughtful, happy, and excited about the candy. passersby throng past them on a busy bath street during the christmas market."
+    month: november
+    photographer: 3
+  -
+    image: 11-sheena.jpg
+    image_title: "Northern Lights / Aurora Borealis"
+    caption: "Northern Lights / Aurora Borealis"
+    description: "On a Norwegian cruise into the Artic Circle we were really lucky to witness the incredible Northern Lights, during 4 of the evenings. The wintery scenery and wildlife were also spectacular - reindeer, Artic foxes, brown bears, lynx, moose, musk ox, whales, dolphins, and countless bird species including white-tailed eagles. Highly recommend!"
+    alt: "Predominately orange and green skies."
+    month: november
+    photographer: 18
+  -
+    image: 11-simon_field.jpg
+    image_title: "No Pushing"
+    caption: "No Pushing"
+    description: "Sometimes it's possible to have no wind at all. At which point, desperate measures are called for - though pushing isn't allowed!"
+    alt: "Two dinghies racing on a flat lake in very calm conditions, with no ripples. Both sailors are pushing their sails forward."
+    month: november
+    photographer: 90
+  -
+    image: 11-stephen.jpg
+    image_title: "Glasgow at Twilight"
+    caption: "Glasgow at twilight"
+    description: "A view over the river at twilight after sunset in Glasgow."
+    alt: "Twilight view over a river with reflection of buildings."
+    month: november
+    photographer: 75
+  -
+    image: 11-steve_fearn.jpg
+    image_title: "Half in, half out"
+    caption: "Half in, half out"
+    description: "The Churn Natural Flood Management (NFM) Project held a photo competition in November. Inspired by Blue Planet and the like, I tried to get a picture half in and half out of the water. This was the best I managed. It didn't even make it into the exhibition but I hope you like it."
+    alt: "The top half of the picture shows the sluice gates in Cirencester. The lower half shows the water plants beneath the surface."
+    month: november
+    photographer: 88
+  -
+    image: 11-steve_newstead.jpg
+    image_title: "Revisiting my youth"
+    caption: "Revisiting my youth"
+    description: "The first band I saw live, hanging with my old school friends in lovely Frome."
+    alt: "Bluetones band playing music on stage"
+    month: november
+    photographer: 95
+  -
+    image: 11-sue.jpg
+    image_title: "Remember, Remember..."
+    caption: "The month of many amazing sunsets!"
+    description: "Top - A new form of star shaped Dahlias - the last of the flowers this month.<br ><br >2 + 3 - Poppy displays decorating our village for Remembrance Day, created by our Craft Class Leader and knitted by our very busy craft group. There was also a lovely wreath of 150 poppies in the window of our coffee shop commissioned by the owner who generously paid £150 to the British Legion.<br ><br >Final image is one of the many glorious sunsets taken from the bottom of our garden. We were really spoilt lately, but sadly did not see the Aurora Borealis in this part of Wales."
+    alt: "Another collage consisting of star shaped dahlias , a display of a soldier paying homage to the grave of another all made from knitted poppies. The path to our local church was also lined with vibrant poppies on stalks. The final photo is of one of the many glorious sunsets we have been treated to in November with stripes of lilac, purple, pinks and orange"
+    month: november
+    photographer: 20
+  -
+    image: 11-teresa.jpg
+    image_title: "Japanese Anenomes"
+    caption: "Japanese Anenomes"
+    description: "I thought November would defeat me for flowers, but I spotted these hidden in the undergrowth. In a normal year they are about 3ft tall."
+    alt: "Japanese anenome flowers in an overgrown plot"
+    month: november
+    photographer: 21
+  -
+    image: 11-tim_blair.jpg
+    image_title: "Worm"
+    caption: "Worm"
+    description: "Our boy's school has an annual house art competition, which the year 7–9s have to enter as part of their work. His house's loose theme was Dune. To me, the first thing that comes to mind with that is ... sand worm! We helped him craft this diorama, all had great fun doing it, and he got a double merit for his hard work!"
+    alt: "A diorama of a many-toothed sandworm emerging from a barren, sandy landscape, with a tiny model of a human in front of the worm for scale."
+    month: november
+    photographer: 71
+  -
+    image: 11-tim_oneill.jpg
+    image_title: "Tiny"
+    caption: "Definitely still a lapdog"
+    description: "Cosmo is definitely still a lapdog, or so he thinks."
+    alt: "Cosmo"
+    month: november
+    photographer: 83
+  -
+    image: 11-tinus.jpg
+    image_title: "Santa spotted in Pall Mall"
+    caption: "Xmas Time!!"
+    description: "Xmas time!"
+    alt: "Xmas Time!"
+    month: november
+    photographer: 94
+  -
+    image: 11-tom.jpg
+    image_title: "Frosty morning"
+    caption: "Frosty morning"
+    description: "It was a beautiful, if cold, walk to exercise on a Saturday morning through autumnal scenes and frost. Lovely colours. Not so lovely temperatures.<br ><br >From <a href=\"https://www.flickr.com/photos/tomnatt/55652463915/\">Flickr</a>."
+    alt: "Path through trees covered in autumn leaves with the ground covered in fallen leaves."
+    month: november
+    photographer: 1
