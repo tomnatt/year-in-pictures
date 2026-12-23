@@ -20,7 +20,7 @@ class Picture
   end
 
   # Add new or overwrite if already present
-  # rubocop:disable Metrics/MethodLength
+  # rubocop:disable-next Metrics/MethodLength
   def insert_sql
     'INSERT OR REPLACE INTO pictures (filename,
                                       image_filename,
@@ -36,7 +36,6 @@ class Picture
                                       unique_name)
       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)'
   end
-  # rubocop:enable Metrics/MethodLength
 
   def values
     unique_name = "#{@filename}#{@month}#{@year}"

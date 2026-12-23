@@ -3,7 +3,7 @@ require_relative 'config'
 require_relative 'db_control'
 
 class AssetCheck
-  # rubocop:disable Metrics/AbcSize, Metrics/MethodLength
+  # rubocop:disable-next Metrics/AbcSize, Metrics/MethodLength
   def self.do_checks
     last_month = Config.last_month
     last_month_name = Date::MONTHNAMES[last_month[:month]].downcase
@@ -39,7 +39,6 @@ class AssetCheck
       puts extra
     end
   end
-  # rubocop:enable Metrics/AbcSize, Metrics/MethodLength
 
   def self.get_image_list(last_month, last_month_number_padded_string)
     images = Dir["#{Config.image_directory(last_month)}/#{last_month_number_padded_string}*.jpg"]

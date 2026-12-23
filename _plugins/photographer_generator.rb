@@ -12,7 +12,7 @@ module PhotographerGenerator
     end
   end
 
-  # rubocop:disable Metrics/MethodLength
+  # rubocop:disable-next Metrics/MethodLength
   class PhotographerPage < Jekyll::Page
     def initialize(site, photographer)
       @site = site                                  # the current site instance
@@ -38,5 +38,4 @@ module PhotographerGenerator
       }
     end
   end
-  # rubocop:enable Metrics/MethodLength
 end
