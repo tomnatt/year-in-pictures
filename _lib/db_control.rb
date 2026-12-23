@@ -58,7 +58,7 @@ class DbControl
     db.execute(pic.insert_sql, pic.values)
   end
 
-  # rubocop:disable Metrics/AbcSize, Metrics/MethodLength
+  # rubocop:disable-next Metrics/AbcSize, Metrics/MethodLength
   def self.add_pictures(year_range)
     db = SQLite3::Database.open Config.database_path
 
@@ -86,7 +86,6 @@ class DbControl
       end
     end
   end
-  # rubocop:enable Metrics/AbcSize, Metrics/MethodLength
 
   def self.get_month_pictures(month, year)
     db = SQLite3::Database.open Config.database_path
