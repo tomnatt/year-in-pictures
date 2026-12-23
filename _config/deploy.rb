@@ -32,7 +32,9 @@ task :deploy do
   deploy do
     invoke :'git:clone'
     invoke :'deploy:link_shared_paths'
-    invoke :'bundle:install'
+    # invoke :'bundle:install'
+    command 'bundle config set --local deployment true'
+    command 'bundle install'
     # cleanup
     invoke :'deploy:cleanup'
   end
