@@ -6,7 +6,7 @@ gem 'jekyll'
 gem 'jekyll-datapage-generator'
 gem 'jekyll-sass-converter'
 gem 'jekyll-sqlite'
-gem 'mina'
+gem 'mina', github: 'tomnatt/mina', require: false, group: :development
 gem 'rainbow'
 gem 'rake'
 gem 'rb-readline'
